@@ -1,0 +1,10 @@
+This is a placeholder download file for Planner Pack 2026 (product-6).
+
+In production, this would be a ZIP archive containing:
+- monthly-spread.pdf
+- weekly-spread.pdf
+- habit-tracker.pdf
+- goal-setting-worksheet.pdf
+- notion-planner.template
+
+Replace this file with the actual product bundle before going live.

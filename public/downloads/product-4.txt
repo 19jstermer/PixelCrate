@@ -1,0 +1,9 @@
+This is a placeholder download file for Social Media Planner (product-4).
+
+In production, this would be a ZIP archive containing:
+- content-calendar.xlsx
+- caption-templates.docx
+- hashtag-tracker.xlsx
+- analytics-dashboard.xlsx
+
+Replace this file with the actual product bundle before going live.

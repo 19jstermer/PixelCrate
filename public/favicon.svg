@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="crate-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="inner-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer pixelated border of the crate box -->
+  <path d="M 6 6 H 26 V 26 H 6 Z" fill="none" stroke="url(#crate-grad)" stroke-width="2" stroke-linejoin="miter" stroke-linecap="square" />
+  
+  <!-- Corner accent pixel blocks -->
+  <rect x="8" y="8" width="4" height="4" fill="url(#crate-grad)" />
+  <rect x="20" y="8" width="4" height="4" fill="url(#crate-grad)" />
+  <rect x="8" y="20" width="4" height="4" fill="url(#crate-grad)" />
+  <rect x="20" y="20" width="4" height="4" fill="url(#crate-grad)" />
+  
+  <!-- Center pixel block (the core of the crate) -->
+  <rect x="13" y="13" width="6" height="6" fill="url(#inner-grad)" rx="1" />
+  
+  <!-- Diagonal boards (made of smaller square pixels) -->
+  <rect x="12" y="12" width="2" height="2" fill="url(#crate-grad)" />
+  <rect x="18" y="18" width="2" height="2" fill="url(#crate-grad)" />
+  <rect x="18" y="12" width="2" height="2" fill="url(#crate-grad)" />
+  <rect x="12" y="18" width="2" height="2" fill="url(#crate-grad)" />
+</svg>

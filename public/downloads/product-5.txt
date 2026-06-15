@@ -1,0 +1,10 @@
+This is a placeholder download file for Resume Bundle (product-5).
+
+In production, this would be a ZIP archive containing:
+- resume-modern.docx
+- resume-classic.docx
+- resume-creative.docx
+- cover-letter.docx
+- portfolio-template.docx
+
+Replace this file with the actual product bundle before going live.

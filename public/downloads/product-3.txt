@@ -1,0 +1,10 @@
+This is a placeholder download file for Social Media Brand Kit (product-3).
+
+In production, this would be a ZIP archive containing:
+- instagram-templates.psd
+- linkedin-banners.psd
+- twitter-headers.psd
+- brand-colors.ase
+- style-guide.pdf
+
+Replace this file with the actual product bundle before going live.

@@ -1,0 +1,8 @@
+This is a placeholder download file for Notion Starter Kit (product-1).
+
+In production, this would be a ZIP archive containing:
+- notion-starter-kit.template (importable Notion template)
+- setup-guide.pdf
+- assets.zip
+
+Replace this file with the actual product bundle before going live.

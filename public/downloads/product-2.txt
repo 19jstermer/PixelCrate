@@ -1,0 +1,8 @@
+This is a placeholder download file for Notion Dashboard Pro (product-2).
+
+In production, this would be a ZIP archive containing:
+- notion-dashboard-pro.template
+- dashboard-guide.pdf
+- progress-tracker.xlsx
+
+Replace this file with the actual product bundle before going live.
