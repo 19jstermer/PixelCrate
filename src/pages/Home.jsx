@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import NewsletterSignup from '../components/NewsletterSignup'
 
 export default function Home() {
   return (
@@ -63,6 +64,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Newsletter Signup */}
+      <NewsletterSignup />
 
       {/* CTA Section */}
       <section className="bg-indigo-600">
