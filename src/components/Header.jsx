@@ -1,17 +1,50 @@
-import { Link } from 'react-router-dom'
+import { useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
 
 export default function Header() {
+  const [searchQuery, setSearchQuery] = useState('')
+  const navigate = useNavigate()
+
+  const handleSearchSubmit = (e) => {
+    e.preventDefault()
+    if (searchQuery.trim()) {
+      navigate(`/products?q=${encodeURIComponent(searchQuery.trim())}`)
+      setSearchQuery('')
+    }
+  }
+
   return (
     <header className="bg-white border-b border-gray-100 sticky top-0 z-50">
-      <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2.5 text-xl font-bold text-indigo-600 tracking-tight">
+      <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+        <Link to="/" className="flex items-center gap-2.5 text-xl font-bold text-indigo-600 tracking-tight flex-shrink-0">
           <img src="/images/logo.svg" alt="PixelCrate Logo" className="h-8 w-8 object-contain" />
-          <span>PixelCrate</span>
+          <span className="hidden sm:inline">PixelCrate</span>
         </Link>
-        <nav className="flex items-center gap-6">
+
+        <form onSubmit={handleSearchSubmit} className="flex-1 max-w-md hidden md:block">
+          <div className="relative">
+            <input
+              type="text"
+              placeholder="Search products..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full pl-9 pr-4 py-1.5 bg-gray-50 border border-gray-100 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:bg-white transition-all"
+            />
+            <svg
+              className="absolute left-3 top-2 h-4 w-4 text-gray-400"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </form>
+
+        <nav className="flex items-center gap-4 sm:gap-6">
           <Link
             to="/"
-            className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium"
+            className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium hidden sm:inline"
           >
             Home
           </Link>
@@ -23,13 +56,13 @@ export default function Header() {
           </Link>
           <Link
             to="/about"
-            className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium"
+            className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium hidden md:inline"
           >
             About
           </Link>
           <Link
             to="/contact"
-            className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium"
+            className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-medium hidden md:inline"
           >
             Contact
           </Link>
@@ -38,7 +71,6 @@ export default function Header() {
             className="text-gray-600 hover:text-gray-900 transition-colors relative"
             aria-label="Cart"
           >
-            {/* Shopping cart SVG icon */}
             <svg
               xmlns="http://www.w3.org/2000/svg"
               className="h-5 w-5"
